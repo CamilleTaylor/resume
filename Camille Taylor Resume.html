@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camille Taylor Resume</title>
+<meta name="claude:search" content="A one-page resume website for a customer success manager, in a light, friendly style with a soft cream background and blue, rose and green accents. It shows a summary, key numbers, a timeline of roles from 2014 to the present, skills, certifications and contact links. Also called an online CV or professional profile page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a LinkedIn-style profile card (name, headline, links) over a calm single column of cards and a leaf-green timeline. */
+:root{
+  --paper:#f7f2e8;
+  --card:#fffdf8;
+  --ink:#1f2430;
+  --soft:#59606e;
+  --line:#e4dccb;
+  --blue:#2f4bb0;
+  --rose:#b5677e;
+  --leaf:#2e6b3e;
+  --leaf-bg:#e5efdf;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--rose)}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:3px}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;text-wrap:balance}
+h2{font:600 26px/1.25 var(--display);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+
+/* profile card */
+.top{padding-top:28px}
+.profile{overflow:hidden}
+.who{padding:24px 28px 28px;display:grid;gap:6px}
+h1{font:600 clamp(32px,6vw,46px)/1.1 var(--display);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h1 svg{width:34px;height:34px;flex:none}
+.headline{font:500 20px/1.4 var(--body);margin:0;max-width:34em}
+.where{margin:0;color:var(--soft);font-size:16px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.links a{font:600 15px var(--body);padding:9px 18px;border-radius:999px;text-decoration:none;border:1.5px solid var(--blue)}
+.links a:first-child{background:var(--blue);color:#fff}
+.links a:hover{background:var(--leaf-bg);color:var(--ink);border-color:var(--leaf)}
+.links a:first-child:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+section{padding:22px 0 0}
+.pad{padding:26px 28px}
+.about p{margin:0 0 14px;max-width:64ch}
+.about p:last-child{margin:0}
+.about .edge{font:500 21px/1.5 var(--display);color:var(--blue);border-left:4px solid var(--leaf);padding-left:18px;margin:0 0 20px;max-width:34em}
+
+/* numbers */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.stat{padding:20px}
+.stat b{display:block;font:600 36px/1.1 var(--display);color:var(--blue);margin-bottom:6px}
+.stat:nth-child(2) b{color:var(--rose)}
+.stat:nth-child(3) b{color:var(--leaf)}
+.stat span{font-size:16px;line-height:1.45;color:var(--soft);display:block}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 34px;list-style:none;display:grid;gap:16px}
+.timeline::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:var(--leaf-bg)}
+.job{position:relative;padding:24px 28px}
+.job::before{content:"";position:absolute;left:-34px;top:30px;width:18px;height:18px;border-radius:50%;background:var(--card);border:3px solid var(--leaf)}
+.job.now::before{background:var(--leaf)}
+.job h3{font:600 21px/1.3 var(--body)}
+.org{color:var(--blue)}
+.meta{margin:4px 0 14px;font-size:15px;color:var(--soft)}
+.job p{margin:0 0 12px;max-width:66ch}
+.job ul{margin:0;padding:0 0 0 20px;display:grid;gap:7px;max-width:66ch}
+.job li::marker{color:var(--leaf)}
+.tag{display:inline-block;font:600 12px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--leaf);background:var(--leaf-bg);padding:2px 9px;border-radius:999px;margin-left:8px;vertical-align:2px}
+
+/* skills */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px}
+.cols .card{padding:22px}
+.cols h3{font:600 14px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--leaf);margin-bottom:10px}
+.cols ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+
+footer{padding:30px 0 64px}
+footer .card{padding:26px 28px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center}
+footer p{margin:0}
+.big{font:600 26px/1.2 var(--display)}
+.contact{line-height:1.9}
+.contact span{color:var(--soft);display:inline-block;min-width:76px}
+
+
+/* growing vine, flowers and drifting seeds (all generated by script) */
+body{position:relative}
+#vine{position:absolute;top:0;left:0;width:100%;pointer-events:none;z-index:2;overflow:visible}
+#seeds{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+@media (max-width:520px){
+  body{font-size:17px}
+  .who,.pad,.job{padding:20px}
+  .timeline{padding-left:28px}
+  .job::before{left:-28px}
+}
+@media print{
+  body{background:#fff;font-size:11pt}
+  .card{border-color:#ccc;break-inside:avoid}
+  .links{display:none}
+  #vine,#seeds{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="card profile">
+      <div class="who">
+        <h1>Camille Taylor
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V15" stroke="#2e6b3e" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M16 17C9 17 5 13 5 6c7 0 11 4 11 11z" fill="#4f9a5f"/><path d="M16 14c0-6 4-10 11-10 0 6-4 10-11 10z" fill="#2e6b3e"/></svg>
+        </h1>
+        <p class="headline">Customer Success Manager | Empathy-driven Support &amp; Data-driven Growth</p>
+        <p class="where">Palatka, Florida</p>
+        <nav class="links" aria-label="Contact links">
+          <a href="https://www.linkedin.com/in/taylorcamille/">LinkedIn</a>
+          <a href="mailto:camille@yourservicegrowth.com">Email Me</a>
+          <a href="https://small-town-marketing.com">Small Town Marketing</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="about">
+    <div class="wrap">
+      <div class="card pad">
+        <h2>About</h2>
+        <p class="edge">Most software is built for people who love software. I work with everyone else.</p>
+        <p>I'm a lifelong learner, committed to bridging the gap between technology-resistant customers and a future that won't wait for them.</p>
+        <p>At Boatyard, I work with marine businesses: marinas, service yards and dealerships. I walk them through setup, train their teams one on one, and stay close until they're seeing real results.</p>
+        <p>On the side, I run Small Town Marketing, where I build websites and local ad campaigns for small rural businesses. I keep the strategy simple and smart, so owners can see how it connects them to their community.</p>
+        <p>Whether it's a marina or a mom-and-pop shop, I start with empathy and clear communication, and I keep my eye on results.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="stats">
+        <div class="card stat"><b>60k+</b><span>users I onboarded, supported and trained at AdEspresso</span></div>
+        <div class="card stat"><b>60k</b><span>readers of the weekly newsletter I wrote</span></div>
+        <div class="card stat"><b>#17</b><span>hire at AdEspresso, where I became the first to own support and onboarding</span></div>
+        <div class="card stat"><b>2015</b><span>the year I started in customer success</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="timeline">
+
+        <li class="card job now">
+          <h3>Customer Success Manager <span class="org">at Boatyard</span><span class="tag">Current</span></h3>
+          <p class="meta">Aug 2024 to present</p>
+          <p>I guide small and mid-size marine businesses from signup to a system they're running confidently.</p>
+          <ul>
+            <li>Rebuilt onboarding flows, survey logic and service setup so new customers get value sooner.</li>
+            <li>Train multi-location marinas, service yards and dealerships one on one.</li>
+            <li>Led several complex data imports: customers, boats, parts catalogs and service menus.</li>
+            <li>Turn what customers struggle with into clear feedback for our product and engineering teams.</li>
+            <li>Lead retention conversations and keep an eye on churn and account health.</li>
+          </ul>
+        </li>
+
+        <li class="card job now">
+          <h3>Company Owner <span class="org">at Small Town Marketing</span><span class="tag">Current</span></h3>
+          <p class="meta">Aug 2023 to present &middot; Putnam County, Florida</p>
+          <p>I help small, rural businesses get found online.</p>
+          <ul>
+            <li>Build and run digital campaigns for rural small businesses.</li>
+            <li>Focus on local search, getting visitors to take action, CRM setup and a brand that's easy to understand.</li>
+            <li>Design, launch and tune local ad funnels for trades, contractors and service businesses.</li>
+            <li>Handle the technical setup too: websites, analytics, messaging and day-to-day workflows.</li>
+          </ul>
+        </li>
+
+        <li class="card job">
+          <h3>Customer Success <span class="org">at CXL</span></h3>
+          <p class="meta">Jan 2023 to Dec 2023 &middot; Austin, Texas</p>
+          <ul>
+            <li>Handled technical support for one of the world's top digital marketing training brands.</li>
+            <li>Onboarded global B2B users and helped them streamline their workflows and manage their accounts.</li>
+            <li>Wrote and kept up the onboarding docs, course guidance and support workflows.</li>
+          </ul>
+        </li>
+
+        <li class="card job">
+          <h3>Implementation Specialist and Customer Success Manager <span class="org">at iCapture</span></h3>
+          <p class="meta">Jun 2019 to Oct 2019 &middot; Boise, Idaho</p>
+          <ul>
+            <li>Built Salesforce-connected surveys for trade expo clients.</li>
+            <li>Ran onboarding sessions for marketing and sales teams.</li>
+            <li>Tracked down API sync errors and CRM pipeline setup problems.</li>
+            <li>Kept the knowledge base and internal process docs up to date.</li>
+          </ul>
+        </li>
+
+        <li class="card job">
+          <h3>Ads Customer Success <span class="org">at Hootsuite</span></h3>
+          <p class="meta">Feb 2017 to May 2019</p>
+          <ul>
+            <li>Guided SMB and mid-market customers through ads onboarding.</li>
+            <li>Created training materials and long-form content on Facebook and Instagram advertising.</li>
+            <li>Ran booking strategies and automated webinar workflows.</li>
+            <li>Helped with content, customer support and onboarding strategy.</li>
+          </ul>
+        </li>
+
+        <li class="card job">
+          <h3>Customer Success <span class="org">at AdEspresso</span></h3>
+          <p class="meta">Feb 2015 to May 2019 &middot; San Francisco Bay Area</p>
+          <p>I was employee #17 and the first person to fully own customer support and onboarding as the company grew. I stayed on through the Hootsuite acquisition.</p>
+          <ul>
+            <li>Onboarded, supported and trained 60k+ active users, from small businesses to mid-market teams.</li>
+            <li>Found and triaged Facebook Ads API issues, and worked directly with engineering to fix bugs and keep things stable.</li>
+            <li>Wrote the product documentation and the weekly newsletter for 60k subscribers.</li>
+            <li>Built training programs (live sessions, onboarding webinars, automated email flows) to help new users get started and stick around.</li>
+            <li>Connected customer success, product and engineering, before and after the acquisition.</li>
+          </ul>
+        </li>
+
+        <li class="card job">
+          <h3>Senior Graphic Designer <span class="org">at Breaking Point Media</span></h3>
+          <p class="meta">Sep 2014 to Feb 2015 &middot; Greater Tampa Bay</p>
+          <ul>
+            <li>Designed brand assets, social content and marketing materials.</li>
+            <li>Ran social strategy and SEO basics, and refreshed client brands.</li>
+          </ul>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Skills and Credentials</h2>
+      <div class="cols">
+        <div class="card">
+          <h3>Top Skills</h3>
+          <ul>
+            <li>Customer Onboarding</li>
+            <li>Churn Management</li>
+            <li>Professional Phone Skills</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul>
+            <li>Advanced Facebook Ads</li>
+            <li>AgoraPulse Certification Course</li>
+            <li>Messaging</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Honors and Awards</h3>
+          <ul>
+            <li>Hootsuite True Grit</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Languages</h3>
+          <ul>
+            <li>English</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="card">
+      <p class="big">Let's Talk.</p>
+      <p class="contact"><span>LinkedIn</span><a href="https://www.linkedin.com/in/taylorcamille/">linkedin.com/in/taylorcamille</a><br>
+        <span>Email</span><a href="mailto:camille@yourservicegrowth.com">camille@yourservicegrowth.com</a></p>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var GREENS=['#617c4a','#52703f','#7a9560','#476338'];
+  var PINK='#d19b99',BLUE='#3e417e',GOLD='#a69d45',CREAM='#fff6ee';
+
+  function el(n,a,parent){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(parent)parent.appendChild(e);return e;}
+  function clamp(v,a,b){return v<a?a:(v>b?b:v);}
+  function rng(seed){return function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};}
+  function easeOutBack(t){var c=1.9;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2);}
+  function ease(t){return 1-Math.pow(1-t,3);}
+
+  var svg=el('svg',{id:'vine','aria-hidden':'true'});
+  document.body.appendChild(svg);
+  var stem=null,items=[],pts=[],cum=[],total=0,docH=0;
+
+  function pointAt(L){
+    var lo=0,hi=cum.length-1;
+    while(lo<hi){var m=(lo+hi)>>1;if(cum[m]<L)lo=m+1;else hi=m;}
+    var i=clamp(lo,2,pts.length-3);
+    var a=pts[i-2],b=pts[i+2];
+    return {x:pts[lo][0],y:pts[lo][1],ang:Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI,i:lo};
+  }
+
+  function leafShape(parent,color){
+    el('path',{d:'M0 0 C4 -7 13 -7 18 0 C13 7 4 7 0 0Z',fill:color},parent);
+    el('path',{d:'M1.5 0 L14 0',stroke:'#e9f0dc','stroke-width':'.7','stroke-linecap':'round',opacity:'.7',fill:'none'},parent);
+  }
+  function tendrilShape(parent){
+    el('path',{d:'M0 0 C6 -3 11 -9 6 -13 C1 -16 -3 -10 1 -7 C3 -6 5 -8 4 -9',stroke:BLUE,'stroke-width':'1.2',fill:'none','stroke-linecap':'round',opacity:'.85'},parent);
+  }
+  function smallFlower(parent,i){
+    var c1=(i%2===0)?PINK:BLUE;
+    for(var k=0;k<5;k++){
+      var a=k*72*Math.PI/180;
+      el('circle',{cx:(Math.cos(a)*6.2).toFixed(2),cy:(Math.sin(a)*6.2).toFixed(2),r:'4.4',fill:c1,opacity:'.95'},parent);
+    }
+    el('circle',{r:'3.6',fill:CREAM},parent);
+    el('circle',{r:'1.8',fill:GOLD},parent);
+  }
+  function bloomShape(parent,R){
+    var g1=el('g',{},parent),g2=el('g',{},parent),g3=el('g',{},parent);
+    for(var k=0;k<10;k++){
+      el('ellipse',{cx:R*.62,cy:0,rx:R*.5,ry:R*.2,fill:(k%2?'#e8c7c4':PINK),transform:'rotate('+(k*36)+')',opacity:'.95'},g1);
+    }
+    el('circle',{r:R*.42,fill:'#fff1ee',opacity:'.85'},g2);
+    for(var j=0;j<44;j++){
+      var a=j*360/44;
+      el('line',{x1:R*.2,y1:0,x2:R*(j%2?.46:.4),y2:0,stroke:(j%3===0?PINK:BLUE),'stroke-width':'1.1','stroke-linecap':'round',transform:'rotate('+a+')'},g2);
+    }
+    el('circle',{r:R*.2,fill:'#fff6ee'},g3);
+    for(var m=0;m<5;m++){
+      var b=(m*72-90)*Math.PI/180;
+      el('circle',{cx:Math.cos(b)*R*.13,cy:Math.sin(b)*R*.13,r:R*.06,fill:GOLD},g3);
+    }
+    for(var n=0;n<3;n++){
+      var c=(n*120+30)*Math.PI/180;
+      el('circle',{cx:Math.cos(c)*R*.05,cy:Math.sin(c)*R*.05,r:R*.045,fill:GREENS[0]},g3);
+    }
+    return [g1,g2,g3];
+  }
+
+  function build(){
+    var sy=window.pageYOffset||0,sx=window.pageXOffset||0;
+    var narrow=window.innerWidth<560;
+    var tl=document.querySelector('.timeline'),jobs=document.querySelectorAll('.job'),fc=document.querySelector('footer .card');
+    if(!tl||!fc)return;
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    items=[];pts=[];cum=[];total=0;
+    docH=document.documentElement.scrollHeight;
+    svg.setAttribute('height',docH);
+    svg.setAttribute('viewBox','0 0 '+window.innerWidth+' '+docH);
+
+    var tr=tl.getBoundingClientRect();
+    var x0=tr.left+sx+10,tlBot=tr.bottom+sy;
+    var dots=[];
+    for(var i=0;i<jobs.length;i++){var r=jobs[i].getBoundingClientRect();dots.push(r.top+sy+40);}
+    var fr=fc.getBoundingClientRect(),footTop=fr.top+sy,cL=fr.left+sx;
+    var xg=Math.max(9,cL-16);
+    var A=narrow?3:4.2,startY=dots[0]-34,swing=70;
+    var yEnd=footTop-46;
+    var bx=cL+(narrow?16:20),by=footTop-2;
+
+    function xOf(y){
+      var w=A*Math.sin(y*.105);
+      if(y<=tlBot)return x0+w;
+      if(y<=tlBot+swing){var u=(y-tlBot)/swing;u=u*u*(3-2*u);return x0+(xg-x0)*u+w;}
+      return xg+w;
+    }
+    for(var y=startY;y<=yEnd;y+=3)pts.push([xOf(y),y]);
+    var p0=pts[pts.length-1],c1=[xg,yEnd+30],c2=[bx-26,by-16];
+    for(var t=.05;t<=1.0001;t+=.05){
+      var mt=1-t;
+      pts.push([mt*mt*mt*p0[0]+3*mt*mt*t*c1[0]+3*mt*t*t*c2[0]+t*t*t*bx,
+                mt*mt*mt*p0[1]+3*mt*mt*t*c1[1]+3*mt*t*t*c2[1]+t*t*t*by]);
+    }
+    cum.push(0);
+    for(var k=1;k<pts.length;k++){
+      var dx=pts[k][0]-pts[k-1][0],dy=pts[k][1]-pts[k-1][1];
+      total+=Math.sqrt(dx*dx+dy*dy);cum.push(total);
+    }
+    var d='M'+pts.map(function(q){return q[0].toFixed(1)+' '+q[1].toFixed(1);}).join(' L');
+    stem=el('path',{d:d,fill:'none',stroke:GREENS[1],'stroke-width':narrow?'2':'2.4','stroke-linecap':'round','stroke-linejoin':'round'},svg);
+    stem.style.strokeDasharray=total.toFixed(1);
+    stem.style.strokeDashoffset=total.toFixed(1);
+
+    // length along the stem for each dot
+    function lenAtY(y){for(var q=0;q<pts.length;q++){if(pts[q][1]>=y)return cum[q];}return total;}
+    var dotLens=dots.map(lenAtY);
+
+    var rand=rng(1210),sc=narrow?.8:1,n=0,step=narrow?58:52;
+    for(var L=36;L<total-70;L+=step){
+      var near=false;for(var z=0;z<dotLens.length;z++){if(Math.abs(L-dotLens[z])<24)near=true;}
+      if(near)continue;
+      var P=pointAt(L),side=(n%2===0)?1:-1,size=(9+rand()*6)*sc/18;
+      var g=el('g',{display:'none'},svg),inner=el('g',{},g);
+      leafShape(inner,GREENS[n%GREENS.length]);
+      items.push({g:g,len:L,span:46,kind:'leaf',x:P.x,y:P.y,ang:P.ang+side*54,s:size*1.0});
+      if(n%3===1){
+        var g2=el('g',{display:'none'},svg),i2=el('g',{},g2);
+        tendrilShape(i2);
+        items.push({g:g2,len:L+8,span:60,kind:'leaf',x:P.x,y:P.y,ang:P.ang-side*66,s:sc*1.05});
+      }
+      n++;
+    }
+    for(var q2=0;q2<dots.length;q2++){
+      var gf=el('g',{display:'none'},svg),inf=el('g',{},gf);
+      smallFlower(inf,q2);
+      items.push({g:gf,len:dotLens[q2],span:70,kind:'flower',x:x0,y:dots[q2],ang:q2*23,s:narrow?.95:1.1});
+    }
+    var R=narrow?17:22,gb=el('g',{display:'none'},svg),parts=bloomShape(gb,R);
+    items.push({g:gb,len:total-140,span:140,kind:'bloom',x:bx,y:by,parts:parts});
+    lastDrawn=-1;
+  }
+
+  var lastDrawn=-1;
+  function update(){
+    if(!stem)return;
+    var sy=window.pageYOffset||0,vh=window.innerHeight;
+    var drawn;
+    if(reduce){drawn=total;}
+    else{
+      var tip=sy+vh*.72;
+      if(sy+vh>=docH-2)tip=1e9;
+      drawn=total;
+      for(var q=0;q<pts.length;q++){if(pts[q][1]>=tip){drawn=cum[q];break;}}
+    }
+    if(Math.abs(drawn-lastDrawn)<.5)return;
+    lastDrawn=drawn;
+    stem.style.strokeDashoffset=(total-drawn).toFixed(1);
+    for(var i=0;i<items.length;i++){
+      var it=items[i],t=clamp((drawn-it.len)/it.span,0,1);
+      if(t<=0){it.g.setAttribute('display','none');continue;}
+      it.g.removeAttribute('display');
+      if(it.kind==='leaf'){
+        it.g.setAttribute('transform','translate('+it.x.toFixed(1)+' '+it.y.toFixed(1)+') rotate('+it.ang.toFixed(1)+') scale('+(it.s*ease(t)).toFixed(3)+')');
+      }else if(it.kind==='flower'){
+        var e=Math.max(.001,easeOutBack(t));
+        it.g.setAttribute('transform','translate('+it.x.toFixed(1)+' '+it.y.toFixed(1)+') rotate('+(it.ang+(1-t)*-50).toFixed(1)+') scale('+(it.s*e).toFixed(3)+')');
+      }else{
+        it.g.setAttribute('transform','translate('+it.x.toFixed(1)+' '+it.y.toFixed(1)+') rotate('+((1-t)*-40).toFixed(1)+')');
+        var e1=ease(t),e2=ease(clamp((t-.25)/.75,0,1)),e3=ease(clamp((t-.5)/.5,0,1));
+        it.parts[0].setAttribute('transform','scale('+(.25+.75*e1).toFixed(3)+')');
+        it.parts[1].setAttribute('transform','scale('+Math.max(.001,e2).toFixed(3)+')');
+        it.parts[2].setAttribute('transform','scale('+Math.max(.001,e3).toFixed(3)+')');
+      }
+    }
+  }
+
+  // drifting seeds in the left margin (wide screens only)
+  var seeds=[],seedSvg=null;
+  function buildSeeds(){
+    if(seedSvg){seedSvg.parentNode.removeChild(seedSvg);seedSvg=null;}
+    seeds=[];
+    if(reduce)return;
+    var fc=document.querySelector('footer .card');if(!fc)return;
+    var cL=fc.getBoundingClientRect().left;
+    if(cL<70)return;
+    seedSvg=el('svg',{id:'seeds','aria-hidden':'true'});
+    document.body.appendChild(seedSvg);
+    var r=rng(77),count=6;
+    for(var i=0;i<count;i++){
+      var g=el('g',{opacity:(.35+r()*.3).toFixed(2)},seedSvg),inner=el('g',{},g);
+      el('line',{x1:0,y1:0,x2:0,y2:9,stroke:'#8a9a73','stroke-width':'.8','stroke-linecap':'round'},inner);
+      for(var k=-4;k<=4;k++){
+        var a=k*17*Math.PI/180,x2=Math.sin(a)*9,y2=-Math.cos(a)*9;
+        el('line',{x1:0,y1:0,x2:x2.toFixed(2),y2:y2.toFixed(2),stroke:'#a9b58f','stroke-width':'.6'},inner);
+        el('circle',{cx:x2.toFixed(2),cy:y2.toFixed(2),r:'.9',fill:'#c4cda9'},inner);
+      }
+      el('ellipse',{cx:0,cy:10,rx:1.4,ry:2.6,fill:'#7d6d4a'},inner);
+      seeds.push({g:g,x:14+r()*(cL-34),base:r()*2000,speed:.12+r()*.18,drift:r()*6.28,sc:.8+r()*.6});
+    }
+  }
+  function tickSeeds(ts){
+    if(seedSvg){
+      var vh=window.innerHeight,sy=window.pageYOffset||0;
+      for(var i=0;i<seeds.length;i++){
+        var s=seeds[i],span=vh+80;
+        var y=((s.base-sy*s.speed*1.6-ts*.012*(.6+s.speed))%span+span)%span-40;
+        var x=s.x+Math.sin(ts*.0007+s.drift)*12;
+        var rot=Math.sin(ts*.0009+s.drift)*18;
+        s.g.setAttribute('transform','translate('+x.toFixed(1)+' '+y.toFixed(1)+') rotate('+rot.toFixed(1)+') scale('+s.sc.toFixed(2)+')');
+      }
+    }
+    requestAnimationFrame(tickSeeds);
+  }
+
+  var pending=false;
+  function rebuild(){build();update();buildSeeds();}
+  function onScroll(){if(pending)return;pending=true;requestAnimationFrame(function(){pending=false;update();});}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',function(){clearTimeout(rebuild._t);rebuild._t=setTimeout(rebuild,120);});
+  window.addEventListener('load',rebuild);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(rebuild);
+  if(window.ResizeObserver){
+    var lastH=0;
+    new ResizeObserver(function(){var h=document.documentElement.scrollHeight;if(Math.abs(h-lastH)>2){lastH=h;rebuild();}}).observe(document.body);
+  }
+  rebuild();
+  if(!reduce)requestAnimationFrame(tickSeeds);
+})();
+</script>
+</body>
+</html>
